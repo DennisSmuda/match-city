@@ -19,8 +19,8 @@
   "devDependencies": {
     "@antfu/eslint-config": "^9.5.1",
     "@testing-library/dom": "^10.4.2",
-    "eslint": "^10.16.0",
-    "jsdom": "^31.0.1",
+    "eslint": "^10.17.0",
+    "jsdom": "^31.2.0",
     "typescript": "^6.0.3",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
